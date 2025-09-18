@@ -1,6 +1,6 @@
 # 👋 Olá! Eu sou o Gabriel  
 
-💻 Estudante de **Informática** no IEMA - Pleno Newton Bello
+💻 Estudante de **Informática** no IEMA - Pleno Newton Bello  
 🌱 Atualmente aprendendo **HTML e CSS**  
 🚀 Sonhando em me tornar **Desenvolvedor Web**  
 
