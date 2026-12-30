@@ -1,39 +1,10 @@
-# 👋 Olá! Eu sou Gabriel  
+# Gabriel / Diasouzag
 
-💻 Estudante do **Curso Técnico de Informática** no **IEMA - Pleno Newton Bello**  
-🌱 Atualmente aprendendo **HTML e CSS**  
-🚀 Sonhando em me tornar **Desenvolvedor Web**  
+Atualmente desenvolvo projetos experimentais com auxílio de inteligência artificial.
 
----
+Meu foco está em automação, ferramentas, modding e soluções para problemas que encontro no dia a dia.
 
-## ✨ Sobre mim
-- 🎯 Objetivo: dominar **Front-end** e depois aprender **Back-end**  
-- 📚 Sempre buscando aprender na prática  
-- 🌍 Moro no Brasil e curto tecnologia  
+## Projetos
 
----
-
-## 🛠️ Tecnologias que estou aprendendo
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
----
-
-## 📂 Projetos (em breve)
-🚧 Ainda construindo meus primeiros projetos.  
-Logo mais vou postar:  
-- 🌐 Página pessoal em HTML e CSS  
-- 🎨 Pequenos experimentos de design  
-- 📋 Projetos práticos de estudo  
-
----
-
-## 🎯 Próximos Passos
-- [ ] Praticar **HTML**  
-- [ ] Melhorar no **CSS**  
-- [ ] Começar **JavaScript**  
-- [ ] Criar meu **portfólio pessoal**  
-
----
-
-✨ Obrigado por visitar meu perfil!  
+- [PixelArt-Painter](https://github.com/Diasouzag/PixelArt-Painter) — Automação de desenhos em pixel art.
+- [Agenda de Sala](https://github.com/Diasouzag/agenda-de-sala) — Agenda escolar digital.
